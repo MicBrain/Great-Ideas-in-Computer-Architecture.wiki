@@ -8,3 +8,4 @@
 
 5. **Performance Measurement and Improvement** - The process of measuring your code, figuring how fast it is and how to improve its performance. Efficiency of computer programs is very important and that forces programmers to constantly try to develop and improve their code. The goal is to use the power of hardware as effective as possible. Using the previous idea is one way for satisfying the needs of performance. 
 
+6. **Dependability via Redundancy** - 
