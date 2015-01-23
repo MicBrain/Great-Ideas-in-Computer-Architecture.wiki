@@ -12,4 +12,8 @@
 
    a. Redundant data centers so that can lose 1 datacenter but Internet service stays online,
 
-   b.  
+   b. Redundant routes so can lose nodes but Internet doesn’t fail,
+
+   c. Redundant disks so that can lose 1 disk but not lose data (Redundant Arrays of Independent Disks/RAID),
+  
+   d. Redundant memory bits of so that can lose 1 bit but no data (Error CorrecVng Code/ECC Memory).
