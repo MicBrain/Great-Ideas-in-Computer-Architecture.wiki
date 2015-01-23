@@ -9,3 +9,5 @@
 5. **Performance Measurement and Improvement** - The process of measuring your code, figuring how fast it is and how to improve its performance. Efficiency of computer programs is very important and that forces programmers to constantly try to develop and improve their code. The goal is to use the power of hardware as effective as possible. Using the previous idea is one way for satisfying the needs of performance. 
 
 6. **Dependability via Redundancy** - Redundancy is so that a failing piece in a specific system doesn’t make the whole system fail. Increasing transistor density reduces the cost of redundancy. This big idea applies to everything from data centers to memory:
+   - Redundant data centers so that can lose 1 datacenter but Internet service stays online,
+   - 
