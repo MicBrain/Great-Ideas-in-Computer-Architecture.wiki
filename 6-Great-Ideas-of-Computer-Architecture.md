@@ -6,5 +6,5 @@
 
 4. **Parallelism** - is a form of computation in which many calculations are carried out simultaneously, operating on the principle that large problems can often be divided into smaller ones, which are then solved concurrently ("in parallel"). Parallelism has been employed for many years, mainly in high-performance computing, but interest in it has grown lately due to the physical constraints preventing frequency scaling. As power consumption (and consequently heat generation) by computers has become a concern in recent years, parallel computing has become the dominant paradigm in computer architecture, mainly in the form of multi-core processors. 
 
-
+5. **Performance Measurement and Improvement** - The process of measuring your code, figuring how fast it is and how to improve its performance. Efficiency of computer programs is very important and that forces programmers to constantly try to develop and improve their code. The goal is to use the power of hardware as effective as possible. Using the previous idea is one way for satisfying the needs of performance. 
 
