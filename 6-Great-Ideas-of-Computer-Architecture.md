@@ -2,5 +2,7 @@
 
 2. **Moore’s Law** - is the observation that, over the history of computing hardware, the number of transistors in a dense integrated circuit doubles approximately every two years. Moore’s Law has proven to be accurate, in part because the law now is used in the semiconductor industry to guide long-term planning and to set targets for research and development. The capabilities of many digital electronic devices are strongly linked to Moore's law: quality-adjusted microprocessor prices, memory capacity, sensors and even the number and size of pixels in digital cameras. All of these are improving at roughly exponential rates as well. Moore's law describes a driving force of technological and social change, productivity, and economic growth in the late twentieth and early twenty-first centuries.
 
+3. **Principle of Locality** - 
+
 
 
