@@ -1,1 +1,1 @@
-Representing Instructions in the Computer
+* Numbers are kept in computer hardware as a series of high and low electronic signals, and so they are considered base 2 numbers (binary numbers). A single digit of binary number is thus the “atom” of computing, since all information is composed of binary digits or bits. This fundamental building block can be one of two values, which can be thought of as several alternatives: high or low, on or off, true or false, or 1 or 0.
