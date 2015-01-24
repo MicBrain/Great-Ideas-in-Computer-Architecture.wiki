@@ -11,3 +11,4 @@
 
     b. Convert 0b0001 0011 0101 0111 1001 1011 1101 1111 to hexadecimal.
 	Using conversion table we get 0x1357 9BDF.
+* Today’s computers are built on two key principles:
