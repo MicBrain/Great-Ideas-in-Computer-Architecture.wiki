@@ -13,5 +13,5 @@
 	Using conversion table we get 0x1357 9BDF.
 * Today’s computers are built on two key principles:
 
-1. * Instructions are represented as numbers.*
+1. *Instructions are represented as numbers.*
 2. *Programs are stored in memory to be read or written, just like numbers.*
