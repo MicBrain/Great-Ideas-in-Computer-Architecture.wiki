@@ -4,7 +4,10 @@
 <img src="https://cloud.githubusercontent.com/assets/5885065/5886303/96925b14-a34c-11e4-8b84-41a820378a01.jpg"
  alt="algo Logo" title="algo" align="right" />
 * We avoid the tedium of reading and writing long, tedious strings of binary numbers by using a higher base than binary that converts easily into binary. Since almost all computer data sizes are multiples of 4, hexadecimal (base 16) numbers are popular. Since base 16 is a power of 2, we can trivially convert by replacing each group of four binary digits by a single hexadecimal digit, and vice verse.
-* **Binary-to-Hexadecimal Conversion and Back:** Use this conversion table to convert this hexadecimal number to binary:
+* **Binary-to-Hexadecimal Conversion and Back:** Use this conversion table to convert this hexadecimal number to binary and vice verse:
 
     a. Convert 0xECA8 6420 to binary. Using the conversion table we get:
 0b1110 1100 1010 1000 0110 0100 0010 0000
+
+    b. Convert 0b0001 0011 0101 0111 1001 1011 1101 1111 to hexadecimal.
+	Using conversion table we get 0x1357 9BDF.
