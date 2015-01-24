@@ -4,3 +4,4 @@
 <img src="https://cloud.githubusercontent.com/assets/5885065/5886303/96925b14-a34c-11e4-8b84-41a820378a01.jpg"
  alt="algo Logo" title="algo" align="right" />
 * We avoid the tedium of reading and writing long, tedious strings of binary numbers by using a higher base than binary that converts easily into binary. Since almost all computer data sizes are multiples of 4, hexadecimal (base 16) numbers are popular. Since base 16 is a power of 2, we can trivially convert by replacing each group of four binary digits by a single hexadecimal digit, and vice verse.
+* **Binary-to-Hexadecimal Conversion and Back:**
