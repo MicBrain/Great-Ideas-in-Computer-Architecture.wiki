@@ -1,1 +1,1 @@
-* **C** provides a variety of data types.
+* **C** provides a variety of data types. The fundamental types are characters, and integers, and floating-point numbers of several sizes. 
