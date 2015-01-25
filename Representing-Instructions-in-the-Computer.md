@@ -15,7 +15,7 @@
 * If we have an n-digit unsigned numerals D(n-1), D(n-2),...D(0) in radix(or base) r, then the value of that numeral is SUM(from 0 to n-1) of r^(i)*D(i).
 * **Convert hexadecimal to decimal** example: 0xFFF = 15 * 16^2 + 15 * 16^1 + 15 * 16^0.
 * We can have signed and unsigned integers. In C/C++ we have unsigned integers, which are used for addresses. Unsigned integers in 32 bit word represent 0 to 2^32 - 1. Signed numbers in C want 1/2 numbers<0, want 1/2 numbers>0 and want one 0.
-* Two's complement treats 0 as positive, so 32 bit word represents 2^32 integers from -2^31 to (2^31)-1 and note that one negative number does not have its positive version. Every computer uses two's complement now.
+* Two's complement treats 0 as positive, so 32 bit word represents 2^32 integers from -2^31 to (2^31)-1 and note that one negative number does not have its positive version. Every computer uses two's complement now. Most significant bit(leftmost) is the sign bit, since 0 means positive(including 0) and 1 means negative
 * Today’s computers are built on two key principles:
 
    1. *Instructions are represented as numbers.*
