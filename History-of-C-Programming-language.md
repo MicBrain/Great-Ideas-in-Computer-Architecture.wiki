@@ -1,0 +1,1 @@
+* **C** is a general-purpose, imperative computer programming language.
