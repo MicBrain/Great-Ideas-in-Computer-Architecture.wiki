@@ -13,7 +13,7 @@
     b. Convert 0b0001 0011 0101 0111 1001 1011 1101 1111 to hexadecimal.
 	Using conversion table we get 0x1357 9BDF.
 * If we have an n-digit unsigned numerals D(n-1), D(n-2),...D(0) in radix(or base) r, then the value of that numeral is SUM(from 0 to n-1) of r^(i)*D(i).
-* **Convert hexadecimal to decimal* example: 
+* **Convert hexadecimal to decimal** example: 
 * Today’s computers are built on two key principles:
 
    1. *Instructions are represented as numbers.*
