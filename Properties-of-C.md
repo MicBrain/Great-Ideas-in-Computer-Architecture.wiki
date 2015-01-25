@@ -4,3 +4,4 @@
 * Functions in C may return values of basic types, structures, unions, or pointers. Any function may be called recursively. The functions of C may exist in separate source files that are compiled separately. Variables may be internal to a function, external but known only within a single source file, or visible to the entire program.
 * **C** provides no operations to deal directly with composite objects such as character strings, sets, lists, or arrays. There are no operations that manipulate an entire array or string, although structures may be copied as a unit. 
 * The language does not define any storage allocation facility other than static definition and the stack discipline provided by the local variables of functions; there is no heap or garbage collection.
+* **C** itself does provides no input/output facilities; there are no READ or WRITE statements, and no built-in file access methods. 
