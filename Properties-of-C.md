@@ -1,2 +1,3 @@
 * **C** provides a variety of data types. The fundamental types are characters, and integers, and floating-point numbers of several sizes. 
 * In C there is a hierarchy of derived data types created with pointers, arrays, structures and unions. Expressions are formed from operations and operands, any expression including an assignment or a function call, can be a statement.
+* **C** provides the functional control-flow constructions required for well-structured programs, statement grouping, decision-making(if-else), selecting one of a set of possible cases(switch), looping with a termination test at the top(while, for) or at the bottom(do), and early loop exit(break).
