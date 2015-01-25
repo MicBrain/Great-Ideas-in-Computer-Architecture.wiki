@@ -1,1 +1,1 @@
-Properties of C
+* **C** provides a variety of data types.
