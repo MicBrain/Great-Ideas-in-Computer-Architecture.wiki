@@ -9,3 +9,4 @@ Make sure you are familiar with all of these techniques before continuing:
 * Convert numbers from IEC prefixing system to SI prefixing system.
 * Convert numbers from SI prefixing system to IEC prefixing system.
 * Understanding the idea of Two's complement and how it actually works.
+* Getting the binary representation of -N, if you have N.
