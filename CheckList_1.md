@@ -8,3 +8,4 @@ Make sure you are familiar with all of these techniques before continuing:
 * Convert hexadecimal number to a binary number.
 * Convert numbers from IEC prefixing system to SI prefixing system.
 * Convert numbers from SI prefixing system to IEC prefixing system.
+* Understanding the idea of Two's complement and how it actually works.
