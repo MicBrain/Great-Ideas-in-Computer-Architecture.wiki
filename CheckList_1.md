@@ -13,3 +13,5 @@ Make sure you are familiar with all of these techniques before continuing:
 * Prove that for any X + (Inverse of X) = -1, where the Inverse of X is the number resulted after flipping all the binary digits of X.
 * Understand that n bits can encode up to 2^n distinct values(things, objects).
 * Understand that overflow/underflow happens when carry into MSB(sign bit) != carry out from MSB(sign bit).
+* If adding two positive numbers and the result is negative then overflow has happened.
+* If adding two negative numbers and the result is positive then overflow has happened.
