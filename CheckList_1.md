@@ -6,3 +6,5 @@ Make sure you are familiar with all of these techniques before continuing:
 * Convert hexadecimal number to a decimal number.
 * Convert binary number to a hexadecimal number.
 * Convert hexadecimal number to a binary number.
+* Convert numbers from IEC prefixing system to SI prefixing system.
+* Convert numbers from SI prefixing system to IEC prefixing system.
