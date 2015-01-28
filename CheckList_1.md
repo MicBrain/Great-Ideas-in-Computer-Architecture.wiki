@@ -11,4 +11,4 @@ Make sure you are familiar with all of these techniques before continuing:
 * Understanding the idea of Two's complement and how it actually works.
 * Getting the binary representation of -N, if you have N.
 * Prove that for any X + (Inverse of X) = -1, where the Inverse of X is the number resulted after flipping all the binary digits of X.
-* Understand that n bits can encode 2^n values.
+* Understand that n bits can encode 2^n distinct values(things).
