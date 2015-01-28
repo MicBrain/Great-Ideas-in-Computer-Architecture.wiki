@@ -15,3 +15,4 @@ Make sure you are familiar with all of these techniques before continuing:
 * Understand that overflow/underflow happens when carry into MSB(sign bit) != carry out from MSB(sign bit).
 * If adding two positive numbers and the result is negative then overflow has happened.
 * If adding two negative numbers and the result is positive then overflow has happened.
+* There never can be an overflow, when the signs of the operands are different.
