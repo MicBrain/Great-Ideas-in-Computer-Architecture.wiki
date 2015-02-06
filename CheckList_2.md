@@ -6,3 +6,5 @@ Understand that:
 * int *x - Tells compiler that variable x is address of an int.
 * x = &y - Tells compiler to assign the address of y to x. & is called an "address operator" in this context.
 * z = *x - Tells compiler to assign the value at address in x to z. * called the "dereference operator" in this context.
+
+* Main components of a computer - Processor, Memory, I/O systems.
