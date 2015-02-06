@@ -7,4 +7,4 @@ Understand that:
 * x = &y - Tells compiler to assign the address of y to x. & is called an "address operator" in this context.
 * z = *x - Tells compiler to assign the value at address in x to z. * called the "dereference operator" in this context.
 
-* Main components of a computer - Processor, Memory, I/O systems.
+* Main components of a computer - Processor(brain of the computer), Memory, I/O systems.
