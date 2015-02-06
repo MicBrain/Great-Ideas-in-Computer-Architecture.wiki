@@ -2,3 +2,7 @@ Understand that:
 
 * Unlike Java, C is a function oriented language; it is based around functions and a unit of programming in C is a function.
 * There is no garbage collection in C; programmers should do all that stuff manually
+
+* int *x - Tells compiler that variable x is address of an int.
+* x = &y - Tells compiler to assign the address of y to x. & is called an "address operator" in this context.
+* z = *x - Tells compiler to assign the value at address in x to z. * called the "dereference operator" in this context.
