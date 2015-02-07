@@ -1,1 +1,1 @@
-Helpful resources for C
+* Pointers - http://www.cprogramming.com/tutorial/c/lesson6.html
