@@ -1,1 +1,1 @@
-* Pointers - http://www.cprogramming.com/tutorial/c/lesson6.html
+* General Ideas about Pointers - http://www.cprogramming.com/tutorial/c/lesson6.html
