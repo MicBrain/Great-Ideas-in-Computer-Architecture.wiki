@@ -7,4 +7,5 @@ Understand that:
 * x = &y - Tells compiler to assign the address of y to x. & is called an "address operator" in this context.
 * z = *x - Tells compiler to assign the value at address in x to z. * called the "dereference operator" in this context.
 * To avoid crashing your program, you should always initialize pointers before you use them. 
+* It is always a good practice to assign a NULL value to a pointer variable in case you do not have exact address to be assigned. This is done at the time of variable declaration. A pointer that is assigned NULL is called a null pointer.
 * Main components of a computer - Processor(brain of the computer), Memory, I/O systems.
