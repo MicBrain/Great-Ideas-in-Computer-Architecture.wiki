@@ -1,2 +1,3 @@
 * General Ideas about Pointers - http://www.cprogramming.com/tutorial/c/lesson6.html
+                                 http://www.tutorialspoint.com/cprogramming/c_array_of_pointers.htm
 * Quiz about Pointers - http://www.cprogramming.com/tutorial/c/quiz/quiz6.html
