@@ -12,6 +12,6 @@ Understand that:
 * Main components of a computer - Processor(brain of the computer), Memory, I/O systems.
 * In C language there is a difference between ++i and i++. ++i will increment the value of i, and then return the incremented value.
 
-i = 1;
-j = ++i;
-(i is 2, j is 2)
+`i = 1;`
+`j = ++i;`
+`(i is 2, j is 2)`
