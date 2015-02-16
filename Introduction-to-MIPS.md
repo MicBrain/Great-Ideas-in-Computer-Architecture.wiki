@@ -1,2 +1,3 @@
 *  The words of a computer's language are called instructions, and its vocabulary is called an instruction set.
 * The chosen instruction set comes from MIPS, which is typical of instruction sets designed since the 1980s. Almost 100 million of these popular microprocessors were manufactured in 2002, and they are found in products from ATI Technologies, Broadcom, Cisco, NEC, Nintendo, Silicon Graphics, Sony, Texas Instruments, and Toshiba, among others. 
+*  Note that unlike other programming languages, each line of MIPS can contain at most one instruction. Another difference from C is that comments always terminate at the end of a line.
