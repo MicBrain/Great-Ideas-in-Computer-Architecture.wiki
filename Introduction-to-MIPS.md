@@ -1,4 +1,5 @@
 *  The words of a computer's language are called instructions, and its vocabulary is called an instruction set.
 * The chosen instruction set comes from MIPS, which is typical of instruction sets designed since the 1980s. Almost 100 million of these popular microprocessors were manufactured in 2002, and they are found in products from ATI Technologies, Broadcom, Cisco, NEC, Nintendo, Silicon Graphics, Sony, Texas Instruments, and Toshiba, among others. 
 *  Note that unlike other programming languages, each line of MIPS can contain at most one instruction. Another difference from C is that comments always terminate at the end of a line. Requiring every instruction to have exactly three operands, no more and no less, conforms to the philosophy of keeping the hardware simple: hardware for a variable number of operands is more complicated than hardware for a ﬁxed number. 
-* The translation from C to MIPS assembly language instructions is performed by the compiler
+* The translation from C to MIPS assembly language instructions is performed by the compiler.
+* Unlike programs in high-level languages, the operands of arithmetic instructions are restricted; they must be from a limited number of special locations built directly in hardware called registers.
