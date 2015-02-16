@@ -1,0 +1,1 @@
+*  The words of a computer's language are called instructions, and its vocabulary is called an instruction set.
