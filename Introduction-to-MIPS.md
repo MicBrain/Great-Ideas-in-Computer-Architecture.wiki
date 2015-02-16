@@ -8,3 +8,4 @@
 * One major difference between the variables of a programming language and registers is the limited number of registers, typically 32 on current computers. MIPS has 32 registers.
 * Although we could simply write instructions using numbers for registers, from 0 to 31, the MIPS convention is to use two-character names following a dollar sign to represent a register.
 * It is the compiler’s job to associate program variables with registers. 
+*  A quick add instruction with one constant operand is called add immediate or addi. 
