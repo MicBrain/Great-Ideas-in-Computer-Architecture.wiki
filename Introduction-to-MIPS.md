@@ -9,3 +9,4 @@
 * Although we could simply write instructions using numbers for registers, from 0 to 31, the MIPS convention is to use two-character names following a dollar sign to represent a register.
 * It is the compiler’s job to associate program variables with registers. 
 *  A quick add instruction with one constant operand is called add immediate or addi. 
+* Instructions are kept in the computer as a series of high and low electronic signals and may be represented as numbers. In fact, each piece of an instruction can be considered as an individual number, and placing these numbers side by side forms the instruction. 
