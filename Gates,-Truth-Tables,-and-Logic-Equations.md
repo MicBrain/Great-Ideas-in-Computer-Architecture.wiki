@@ -1,1 +1,1 @@
-Gates, Truth Tables, and Logic Equations
+* The electronics inside a modern computer are digital. Digital electronics operate with only two voltage levels of interest: a high voltage and a low voltage.
