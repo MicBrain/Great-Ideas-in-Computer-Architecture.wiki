@@ -4,3 +4,4 @@ Make sure you:
 2. Can convert from a truth table to the boolean representation and vice versa.
 3. Simplify boolean representation of the function.
 4. Understand the idea of a clock, clock cycle, propagation delay and flip-flops.
+5. Understand how to construct FSM based on given information.
